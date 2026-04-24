@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project Gallery</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+     <nav>   
+        <h1>My Portfolio</h1>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+     </nav>
+
+     <!-- Gallery Section -->
+     <section class="gallery">
+        <h2>My Projects</h2>
+        <div class="gallery-container">
+
+            <!-- Project 1 -->
+             <div class="card">
+                <img src="Assets/project1.jpg" alt="Project 1">
+                <h3>Motion Sensor with alarm and OLED display message</h3>
+                <p>Using a PIR sensor, when motion is detected an alarm (buzzer) goes off 
+                as well as a "motion detected" message appears on the OLED screen.</p>
+
+                <div class="progress-bar">
+                    <div class="progress" style="width:100%;">100%</div>                    
+                </div>
+
+                <a href="project1.html" class="btn">View Details</a>
+             </div>
+
+             <!-- Project 2 -->
+              <div class="card">
+                <img src="Assets/project2.jpg" alt="Project 2">
+                <h3>Gas detection system</h3>
+                <p>Using an MQ2 gas sensor, when a gas leak is detected an alarm (buzzer)
+                goes off and a warning gets sent to your phone via bluetooth as well as a
+                message gets displayed on an LCD screen.</p>
+                
+                <div class="progress-bar">
+                    <div class="progress" style="width:80%;">80%</div>
+                </div>
+              
+              <a href="project2.html" class="btn">View Details</a>
+              </div>
+        </div>        
+     </section>
+</body>
+</html>

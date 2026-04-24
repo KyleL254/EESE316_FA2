@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+<body>
+    <nav>   
+        <h1>My Portfolio</h1>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+     </nav>
+
+     <section class="contact">
+        <h2>Contact Me</h2>
+
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name">
+            <small class="error" id="nameError"></small>
+
+            <input type="email" id="email" placeholder="Your Email">
+            <small class="error" id="emailError"></small>
+
+            <select id="interest">
+                <option>PIR Detection System</option>
+                <option>MQ2 Gas Detection System</option>
+                <option>New Project Request</option>
+                <option>Other</option>
+            </select>
+            <small class="error" id="interestError"></small>
+
+            <textarea id="message" placeholder="Your Message"></textarea>
+            <small class="error" id="messageError"></small>
+
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+     </section>
+     <script src="js/script.js"></script>
+</body>
+</head>
+</html>
